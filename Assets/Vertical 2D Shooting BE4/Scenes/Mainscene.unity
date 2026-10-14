@@ -222,6 +222,7 @@ GameObject:
   - component: {fileID: 382194988}
   - component: {fileID: 382194987}
   - component: {fileID: 382194986}
+  - component: {fileID: 382194989}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -303,6 +304,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &382194989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 382194985}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 72f9b45aab6f1a54699695659c15bb4f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::test0933
 --- !u!1 &465519929 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3306745669965388601, guid: b2fa18d83920e3445b95e641992d7e96, type: 3}
