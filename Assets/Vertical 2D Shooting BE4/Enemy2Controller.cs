@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+
+
 public class Enemy2Controller : MonoBehaviour
 {
     public float moveSpeed = 2.0f;
@@ -9,6 +11,10 @@ public class Enemy2Controller : MonoBehaviour
     public Sprite hitSprite;
     public float hitDuration = 0.2f;
     public int hitScore = 10;
+
+    public int healt = 5;
+    public int killScore = 300;
+
 
     private int direction = 1;
 

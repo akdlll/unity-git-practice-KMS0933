@@ -6,6 +6,8 @@ public class BossController : MonoBehaviour
     public float hitDuration = 0.2f;
     public int hitScore = 100;
 
+    public int healt = 50;
+    public int killScore = 10000;
     private SpriteRenderer spriteRenderer;
     private Sprite originalSprite;
     private Coroutine hitCoroutine;
@@ -22,7 +24,16 @@ public class BossController : MonoBehaviour
         {
             Destroy(other.gameObject);
 
+            healt -= 1;
+
             ScoreManager.instance.AddScore(hitScore);
+
+            if (healt <= 0)
+            {
+                ScoreManager.instance.AddScore(killScore);
+                Destroy(gameObject);
+                return;
+            }
 
             if (hitCoroutine != null)
             {
